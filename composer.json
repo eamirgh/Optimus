@@ -3,6 +3,18 @@
     "description": "High-performance image and asset optimization engine for Laravel",
     "keywords": ["laravel", "image", "optimus", "performance", "webp", "avif", "blade", "srcset", "imgproxy", "cloudinary"],
     "license": "MIT",
+    "homepage": "https://eamirgh.github.io/Optimus/",
+    "authors": [
+        {
+            "name": "Amir Ghaffari Heravi",
+            "homepage": "https://www.metanegar.ir",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/eamirgh/Optimus/issues",
+        "source": "https://github.com/eamirgh/Optimus"
+    },
     "type": "library",
     "require": {
         "php": "^8.2",
